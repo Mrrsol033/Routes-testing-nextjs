@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Header from "@/components/Header";
+import { Toast } from "radix-ui";
 
 export const metadata: Metadata = {
   title: "Photo Feed App",
@@ -16,8 +18,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <Header />
+        
         <main>{children}</main>
         {modal} 
+        
         <div id="modal-root" />
       </body>
     </html>
